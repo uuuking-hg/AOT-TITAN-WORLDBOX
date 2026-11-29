@@ -1,0 +1,32 @@
+# 构建产物与发布包：这些走 GitHub Releases，不进仓库历史
+artifacts/
+*.zip
+*.dll
+*.pdb
+
+# 发布副本：由 tools/seal-release.py 从 src/AOT_TITAN_GRAPPLE 生成，
+# 内容和指纹都在打包时产出，纳入版本库只会造成两份源码不同步。
+src/AOT_TITAN_GRAPPLE_Release/
+
+# 第三方工具二进制（Roslyn 编译器、ILSpy），约 35 MB，按需自行下载
+tools/roslyn/
+tools/ilspy/
+tools/__pycache__/
+__pycache__/
+*.pyc
+
+# 游戏原版参考文件与逆向产物
+_ref/
+
+# 本地输出与编辑器
+ws_out/
+.workbuddy/
+.vs/
+.idea/
+*.user
+*.suo
+
+# 操作系统噪音
+.DS_Store
+Thumbs.db
+desktop.ini
