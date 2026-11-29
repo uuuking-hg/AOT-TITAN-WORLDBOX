@@ -2,6 +2,9 @@
 
 **作者：uuu** · B站 UID：[699663756](https://space.bilibili.com/699663756)  
 给视频点赞的同时也请给Github项目点赞👍  
+https://wwbhf.lanzoul.com/iCUPG4hry7ni
+密码:5tqd  
+
 
 **适配：WorldBox 0.51.2** · 需要 NeoModLoader
 
