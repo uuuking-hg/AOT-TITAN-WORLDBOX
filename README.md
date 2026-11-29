@@ -1,7 +1,8 @@
 # 进击的巨人 · WorldBox 模组 v1.0.0
 
 **作者：uuu** · B站 UID：[699663756](https://space.bilibili.com/699663756)  
-给视频点赞的同时也请给Github项目点赞👍
+给视频点赞的同时也请给Github项目点赞👍  
+
 **适配：WorldBox 0.51.2** · 需要 NeoModLoader
 
 在 WorldBox 里重演进击的巨人的故事
